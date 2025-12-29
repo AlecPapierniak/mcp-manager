@@ -1,11 +1,28 @@
 {
-  "name": "mcp-manager",
-  "version": "0.1.0",
-  "private": true,
+  "name": "@alecpapierniak/mcp-manager",
+  "version": "0.1.2",
+  "description": "Manage MCP servers for your Claude projects",
+  "author": "Alec Papierniak <alec@papierniak.net>",
+  "bin": {
+    "mcp-manager": "./bin/cli.js",
+    "@alecpapierniak/mcp-manager": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    ".next/build/",
+    ".next/server/",
+    ".next/static/",
+    ".next/*.json",
+    ".next/BUILD_ID",
+    ".next/package.json",
+    "public/",
+    "next.config.mjs"
+  ],
   "scripts": {
     "dev": "next dev -p 33239 --turbopack",
     "build": "next build",
     "start": "next start -p 33239",
+    "prepare": "next build",
     "lint": "eslint",
     "e2e": "playwright test --reporter=list",
     "e2e:video": "playwright test --reporter=list --video=on",

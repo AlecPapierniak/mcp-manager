@@ -29,7 +29,7 @@ Requires Node.js 20+.
 ### Run once with npx
 
 ```bash
-npx @alecpapierniak/mcp-manager
+npx @alecpapierniak/mcp-manager@latest
 ```
 
 This downloads and starts the server. Open `http://localhost:33239` in your browser.

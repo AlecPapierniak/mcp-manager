@@ -1,0 +1,33 @@
+# Source files (not needed for production)
+app/
+e2e/
+e2e-results/
+src/
+
+# Config files not needed at runtime
+tsconfig.json
+eslint.config.mjs
+postcss.config.mjs
+playwright.config.ts
+CLAUDE.md
+README.md
+
+# Development artifacts
+node_modules/
+.git/
+.gitignore
+package-lock.json
+
+# Next.js cache and dev artifacts (large files)
+.next/cache
+.next/dev
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
