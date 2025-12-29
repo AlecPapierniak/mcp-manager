@@ -1,0 +1,32 @@
+{
+  "name": "mcp-manager",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 33239 --turbopack",
+    "build": "next build",
+    "start": "next start -p 33239",
+    "lint": "eslint",
+    "e2e": "playwright test --reporter=list",
+    "e2e:video": "playwright test --reporter=list --video=on",
+    "e2e:desktop": "playwright test --project=chromium-desktop --reporter=list",
+    "e2e:mobile": "playwright test --project=chromium-mobile --reporter=list"
+  },
+  "dependencies": {
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "@tanstack/react-query": "5.80.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.18",
+    "@types/node": "20.19.27",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.1.1",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3",
+    "@playwright/test": "1.52.0"
+  }
+}
